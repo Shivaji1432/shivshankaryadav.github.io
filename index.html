@@ -6,9 +6,6 @@
   <meta name="description" content="ShivShankar Yadav — Java Backend Developer specializing in Spring Boot, Spring Security, REST APIs, and scalable server-side architecture. Based in Ahmedabad, Gujarat." />
   <meta name="keywords" content="Java Developer, Spring Boot, Backend Developer, REST API, Spring Security, Ahmedabad, Hibernate, MySQL, JPA" />
   <meta name="author" content="ShivShankar Yadav" />
-  <meta property="og:title" content="ShivShankar Yadav — Java Backend Developer" />
-  <meta property="og:description" content="Building scalable, secure Java backend systems with Spring Boot, REST APIs, and modern database solutions." />
-  <meta property="og:type" content="website" />
   <title>ShivShankar Yadav | Java Backend Developer</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,19 +13,18 @@
 </head>
 <body>
 
-  <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="nav-brand">
         <span class="brand-bracket">&lt;</span>ShivShankar<span class="brand-slash">/</span><span class="brand-bracket">&gt;</span>
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#about"   class="nav-link">About</a></li>
-        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#github"  class="nav-link">GitHub</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#github"   class="nav-link">GitHub</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
         <li>
           <a href="#" class="nav-resume" onclick="downloadResume()">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -42,51 +38,31 @@
     </div>
   </nav>
 
-  <!-- ═══════════════════════════════ HERO ════════════════════════════════ -->
   <section class="hero" id="hero">
     <div class="hero-bg-grid"></div>
     <div class="hero-glow hero-glow-1"></div>
     <div class="hero-glow hero-glow-2"></div>
-
     <div class="hero-container">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Available for Backend Roles
-      </div>
-
-      <div class="hero-code-line">
-        <span class="code-keyword">@RestController</span>
-      </div>
-
-      <h1 class="hero-name">
-        ShivShankar<br />
-        <span class="hero-name-accent">Yadav</span>
-      </h1>
-
+      <div class="hero-badge"><span class="badge-dot"></span>Available for Backend Roles</div>
+      <div class="hero-code-line"><span class="code-keyword">@RestController</span></div>
+      <h1 class="hero-name">ShivShankar<br /><span class="hero-name-accent">Yadav</span></h1>
       <div class="hero-role">
         <span class="role-prefix">public class </span>
         <span class="role-title" id="typedRole"></span>
         <span class="cursor-blink">|</span>
       </div>
-
       <p class="hero-tagline">
         Building the invisible infrastructure that makes apps <em>fast</em>, <em>secure</em>, and <em>scalable</em>.
         Spring Boot · REST APIs · Java Ecosystem
       </p>
-
       <div class="hero-location">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         Ahmedabad, Gujarat, India
       </div>
-
       <div class="hero-actions">
-        <a href="#projects" class="btn-primary">
-          View Projects
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
+        <a href="#projects" class="btn-primary">View Projects <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         <a href="#contact" class="btn-secondary">Get in Touch</a>
       </div>
-
       <div class="hero-stack">
         <span class="stack-label">Core Stack</span>
         <div class="stack-tags">
@@ -100,51 +76,27 @@
         </div>
       </div>
     </div>
-
-    <div class="hero-scroll">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
+    <div class="hero-scroll"><div class="scroll-line"></div><span>Scroll</span></div>
   </section>
 
-  <!-- ═══════════════════════════════ ABOUT ════════════════════════════════ -->
   <section class="section about" id="about">
     <div class="container">
       <div class="section-eyebrow">01 — About</div>
       <h2 class="section-title">The Developer<br /><span class="accent">Behind the APIs</span></h2>
-
       <div class="about-grid">
         <div class="about-text">
-          <p class="about-lead">
-            Passionate Java Backend Developer focused on building scalable, secure, and efficient server-side applications that power real-world products.
-          </p>
-          <p>
-            I specialize in the Java ecosystem — from designing RESTful APIs with Spring Boot to securing them with Spring Security and JWT, optimizing database interactions with Hibernate/JPA, and ensuring clean layered architecture in every project.
-          </p>
-          <p>
-            My approach: write code that's easy to read, test, and extend. Backend development is about solving hard problems quietly — and making sure the frontend team never has to think about what's happening underneath.
-          </p>
+          <p class="about-lead">Passionate Java Backend Developer focused on building scalable, secure, and efficient server-side applications that power real-world products.</p>
+          <p>I specialize in the Java ecosystem — from designing RESTful APIs with Spring Boot to securing them with Spring Security and JWT, optimizing database interactions with Hibernate/JPA, and ensuring clean layered architecture in every project.</p>
+          <p>My approach: write code that's easy to read, test, and extend. Backend development is about solving hard problems quietly — and making sure the frontend team never has to think about what's happening underneath.</p>
           <div class="about-facts">
-            <div class="fact-item">
-              <span class="fact-number">3+</span>
-              <span class="fact-label">Projects Built</span>
-            </div>
-            <div class="fact-item">
-              <span class="fact-number">10+</span>
-              <span class="fact-label">Technologies</span>
-            </div>
-            <div class="fact-item">
-              <span class="fact-number">100%</span>
-              <span class="fact-label">Backend Focus</span>
-            </div>
+            <div class="fact-item"><span class="fact-number">3+</span><span class="fact-label">Projects Built</span></div>
+            <div class="fact-item"><span class="fact-number">10+</span><span class="fact-label">Technologies</span></div>
+            <div class="fact-item"><span class="fact-number">100%</span><span class="fact-label">Backend Focus</span></div>
           </div>
         </div>
-
         <div class="about-card glass-card">
           <div class="about-card-header">
-            <span class="file-dot red"></span>
-            <span class="file-dot yellow"></span>
-            <span class="file-dot green"></span>
+            <span class="file-dot red"></span><span class="file-dot yellow"></span><span class="file-dot green"></span>
             <span class="file-name">ShivShankar.java</span>
           </div>
           <pre class="code-block"><code><span class="code-keyword">public class</span> <span class="code-class">Developer</span> {
@@ -172,118 +124,75 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════════════ SKILLS ════════════════════════════════ -->
   <section class="section skills" id="skills">
     <div class="container">
       <div class="section-eyebrow">02 — Skills</div>
       <h2 class="section-title">Technical<br /><span class="accent">Expertise</span></h2>
-
       <div class="skills-grid">
-
-        <div class="skill-category glass-card" data-aos="fade-up">
-          <div class="skill-cat-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><polyline points="7 8 12 13 17 8"/></svg>
-          </div>
+        <div class="skill-category glass-card">
+          <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><polyline points="7 8 12 13 17 8"/></svg></div>
           <h3 class="skill-cat-title">Core Java</h3>
           <div class="skill-tags">
-            <span class="skill-tag">Core Java</span>
-            <span class="skill-tag">Advanced Java</span>
-            <span class="skill-tag">OOP</span>
-            <span class="skill-tag">Collections Framework</span>
-            <span class="skill-tag">Multithreading</span>
-            <span class="skill-tag">Exception Handling</span>
-            <span class="skill-tag">Java 21</span>
+            <span class="skill-tag">Core Java</span><span class="skill-tag">Advanced Java</span><span class="skill-tag">OOP</span>
+            <span class="skill-tag">Collections Framework</span><span class="skill-tag">Multithreading</span>
+            <span class="skill-tag">Exception Handling</span><span class="skill-tag">Java 21</span>
           </div>
         </div>
-
-        <div class="skill-category glass-card" data-aos="fade-up" data-delay="100">
-          <div class="skill-cat-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </div>
+        <div class="skill-category glass-card">
+          <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
           <h3 class="skill-cat-title">Spring Ecosystem</h3>
           <div class="skill-tags">
-            <span class="skill-tag highlight">Spring Boot</span>
-            <span class="skill-tag highlight">Spring Security</span>
-            <span class="skill-tag">Spring MVC</span>
-            <span class="skill-tag">Spring Framework</span>
-            <span class="skill-tag">Spring JDBC</span>
-            <span class="skill-tag">JWT Auth</span>
+            <span class="skill-tag highlight">Spring Boot</span><span class="skill-tag highlight">Spring Security</span>
+            <span class="skill-tag">Spring MVC</span><span class="skill-tag">Spring Framework</span>
+            <span class="skill-tag">Spring JDBC</span><span class="skill-tag">JWT Auth</span>
           </div>
         </div>
-
-        <div class="skill-category glass-card" data-aos="fade-up" data-delay="200">
-          <div class="skill-cat-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-          </div>
+        <div class="skill-category glass-card">
+          <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
           <h3 class="skill-cat-title">Database Layer</h3>
           <div class="skill-tags">
-            <span class="skill-tag highlight">MySQL</span>
-            <span class="skill-tag highlight">PostgreSQL</span>
-            <span class="skill-tag">Hibernate / JPA</span>
-            <span class="skill-tag">JDBC</span>
-            <span class="skill-tag">Spring Data</span>
-            <span class="skill-tag">SQL Queries</span>
+            <span class="skill-tag highlight">MySQL</span><span class="skill-tag highlight">PostgreSQL</span>
+            <span class="skill-tag">Hibernate / JPA</span><span class="skill-tag">JDBC</span>
+            <span class="skill-tag">Spring Data</span><span class="skill-tag">SQL Queries</span>
           </div>
         </div>
-
-        <div class="skill-category glass-card" data-aos="fade-up" data-delay="300">
-          <div class="skill-cat-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
-          </div>
+        <div class="skill-category glass-card">
+          <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
           <h3 class="skill-cat-title">API & Web</h3>
           <div class="skill-tags">
-            <span class="skill-tag highlight">REST API</span>
-            <span class="skill-tag">Servlet & JSP</span>
-            <span class="skill-tag">Swagger / OpenAPI</span>
-            <span class="skill-tag">JSON</span>
-            <span class="skill-tag">HTTP Methods</span>
-            <span class="skill-tag">Postman</span>
+            <span class="skill-tag highlight">REST API</span><span class="skill-tag">Servlet & JSP</span>
+            <span class="skill-tag">Swagger / OpenAPI</span><span class="skill-tag">JSON</span>
+            <span class="skill-tag">HTTP Methods</span><span class="skill-tag">Postman</span>
           </div>
         </div>
-
-        <div class="skill-category glass-card" data-aos="fade-up" data-delay="400">
-          <div class="skill-cat-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
-          </div>
+        <div class="skill-category glass-card">
+          <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
           <h3 class="skill-cat-title">Security</h3>
           <div class="skill-tags">
-            <span class="skill-tag highlight">Spring Security 6</span>
-            <span class="skill-tag">JWT Tokens</span>
-            <span class="skill-tag">BCrypt</span>
-            <span class="skill-tag">Role-Based Auth</span>
-            <span class="skill-tag">OAuth Concepts</span>
-            <span class="skill-tag">CORS</span>
+            <span class="skill-tag highlight">Spring Security 6</span><span class="skill-tag">JWT Tokens</span>
+            <span class="skill-tag">BCrypt</span><span class="skill-tag">Role-Based Auth</span>
+            <span class="skill-tag">OAuth Concepts</span><span class="skill-tag">CORS</span>
           </div>
         </div>
-
-        <div class="skill-category glass-card" data-aos="fade-up" data-delay="500">
-          <div class="skill-cat-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          </div>
+        <div class="skill-category glass-card">
+          <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
           <h3 class="skill-cat-title">Tools & DevOps</h3>
           <div class="skill-tags">
-            <span class="skill-tag">Maven</span>
-            <span class="skill-tag">Git & GitHub</span>
-            <span class="skill-tag">IntelliJ IDEA</span>
-            <span class="skill-tag">pgAdmin</span>
-            <span class="skill-tag">MySQL Workbench</span>
-            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">Maven</span><span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">IntelliJ IDEA</span><span class="skill-tag">pgAdmin</span>
+            <span class="skill-tag">MySQL Workbench</span><span class="skill-tag">Postman</span>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════ PROJECTS ════════════════════════════ -->
   <section class="section projects" id="projects">
     <div class="container">
       <div class="section-eyebrow">03 — Projects</div>
       <h2 class="section-title">Featured<br /><span class="accent">Projects</span></h2>
-
       <div class="projects-grid">
 
-        <!-- Project 1 -->
         <div class="project-card glass-card">
           <div class="project-header">
             <div class="project-num">01</div>
@@ -293,45 +202,21 @@
               </a>
             </div>
           </div>
-
-          <div class="project-icon-wrap">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-
+          <div class="project-icon-wrap"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
           <h3 class="project-title">User Authentication System</h3>
-          <p class="project-desc">
-            Production-ready auth system with user registration, login, and stateless JWT-based session management. Full RBAC with Spring Security 6, BCrypt password encoding, and custom filter chain.
-          </p>
-
+          <p class="project-desc">Production-ready auth system with user registration, login, and stateless JWT-based session management. Full RBAC with Spring Security 6, BCrypt password encoding, and custom filter chain.</p>
           <div class="project-highlights">
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              JWT stateless authentication
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Role-based access control (ADMIN / USER)
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              BCrypt password encoding
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Swagger UI with Bearer Auth
-            </div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>JWT stateless authentication</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Role-based access control (ADMIN / USER)</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>BCrypt password encoding</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Swagger UI with Bearer Auth</div>
           </div>
-
           <div class="project-tech">
-            <span class="tech-badge">Spring Boot</span>
-            <span class="tech-badge">Spring Security 6</span>
-            <span class="tech-badge">JWT</span>
-            <span class="tech-badge">MySQL</span>
-            <span class="tech-badge">Maven</span>
+            <span class="tech-badge">Spring Boot</span><span class="tech-badge">Spring Security 6</span>
+            <span class="tech-badge">JWT</span><span class="tech-badge">MySQL</span><span class="tech-badge">Maven</span>
           </div>
         </div>
 
-        <!-- Project 2 -->
         <div class="project-card glass-card featured">
           <div class="featured-label">Featured</div>
           <div class="project-header">
@@ -342,45 +227,21 @@
               </a>
             </div>
           </div>
-
-          <div class="project-icon-wrap">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-
+          <div class="project-icon-wrap"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
           <h3 class="project-title">Employee Management System</h3>
-          <p class="project-desc">
-            Complete CRUD system exposing fully documented REST APIs for managing employee records. Built with Spring Boot and JPA, featuring paginated responses, proper HTTP semantics, and a layered service architecture.
-          </p>
-
+          <p class="project-desc">Complete CRUD system exposing fully documented REST APIs for managing employee records. Built with Spring Boot and JPA, featuring paginated responses, proper HTTP semantics, and a layered service architecture.</p>
           <div class="project-highlights">
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Full CRUD REST endpoints
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Spring Data JPA + Hibernate
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Global exception handling
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Swagger OpenAPI documentation
-            </div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Full CRUD REST endpoints</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Spring Data JPA + Hibernate</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Global exception handling</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Swagger OpenAPI documentation</div>
           </div>
-
           <div class="project-tech">
-            <span class="tech-badge">Spring Boot</span>
-            <span class="tech-badge">JPA / Hibernate</span>
-            <span class="tech-badge">REST API</span>
-            <span class="tech-badge">MySQL</span>
-            <span class="tech-badge">Swagger</span>
+            <span class="tech-badge">Spring Boot</span><span class="tech-badge">JPA / Hibernate</span>
+            <span class="tech-badge">REST API</span><span class="tech-badge">MySQL</span><span class="tech-badge">Swagger</span>
           </div>
         </div>
 
-        <!-- Project 3 -->
         <div class="project-card glass-card">
           <div class="project-header">
             <div class="project-num">03</div>
@@ -390,41 +251,18 @@
               </a>
             </div>
           </div>
-
-          <div class="project-icon-wrap">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-          </div>
-
+          <div class="project-icon-wrap"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
           <h3 class="project-title">Student Management System</h3>
-          <p class="project-desc">
-            Layered architecture project using pure JDBC for database access — no ORM abstraction. Demonstrates raw SQL proficiency, RowMapper implementations, connection pooling, and clean separation between DAO, Service, and Controller layers.
-          </p>
-
+          <p class="project-desc">Layered architecture project using pure JDBC for database access — no ORM abstraction. Demonstrates raw SQL proficiency, RowMapper implementations, connection pooling, and clean separation between DAO, Service, and Controller layers.</p>
           <div class="project-highlights">
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Pure JDBC, no ORM
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Layered DAO architecture
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              RowMapper + PreparedStatement
-            </div>
-            <div class="highlight-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Database integration patterns
-            </div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Pure JDBC, no ORM</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Layered DAO architecture</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>RowMapper + PreparedStatement</div>
+            <div class="highlight-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Database integration patterns</div>
           </div>
-
           <div class="project-tech">
-            <span class="tech-badge">Java</span>
-            <span class="tech-badge">JDBC</span>
-            <span class="tech-badge">MySQL</span>
-            <span class="tech-badge">Servlet</span>
-            <span class="tech-badge">JSP</span>
+            <span class="tech-badge">Java</span><span class="tech-badge">JDBC</span>
+            <span class="tech-badge">MySQL</span><span class="tech-badge">Servlet</span><span class="tech-badge">JSP</span>
           </div>
         </div>
 
@@ -432,12 +270,10 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════════════ EDUCATION ════════════════════════════ -->
   <section class="section education" id="education">
     <div class="container">
       <div class="section-eyebrow">04 — Education</div>
       <h2 class="section-title">Academic<br /><span class="accent">Background</span></h2>
-
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-dot"></div>
@@ -458,75 +294,43 @@
           </div>
         </div>
       </div>
-
-      <!-- Certifications -->
       <div class="certs-section">
         <h3 class="certs-title">Certifications</h3>
         <div class="certs-grid">
           <div class="cert-card glass-card">
-            <div class="cert-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
-            </div>
-            <div>
-              <p class="cert-name">Java Programming Masterclass</p>
-              <p class="cert-issuer">Udemy / Oracle Academy</p>
-            </div>
+            <div class="cert-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+            <div><p class="cert-name">Java Programming Masterclass</p><p class="cert-issuer">Udemy / Oracle Academy</p></div>
           </div>
           <div class="cert-card glass-card">
-            <div class="cert-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
-            </div>
-            <div>
-              <p class="cert-name">Spring Boot & Microservices</p>
-              <p class="cert-issuer">Udemy</p>
-            </div>
+            <div class="cert-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+            <div><p class="cert-name">Spring Boot & Microservices</p><p class="cert-issuer">Udemy</p></div>
           </div>
           <div class="cert-card glass-card">
-            <div class="cert-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
-            </div>
-            <div>
-              <p class="cert-name">MySQL Database Design</p>
-              <p class="cert-issuer">MySQL / Coursera</p>
-            </div>
+            <div class="cert-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+            <div><p class="cert-name">MySQL Database Design</p><p class="cert-issuer">MySQL / Coursera</p></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════ GITHUB STATS ════════════════════════ -->
   <section class="section github-section" id="github">
     <div class="container">
       <div class="section-eyebrow">05 — GitHub</div>
       <h2 class="section-title">Code on<br /><span class="accent">GitHub</span></h2>
-
       <div class="github-stats-grid">
-        <div class="github-stat-card glass-card">
-          <div class="stat-value" data-target="3">0</div>
-          <div class="stat-label">Repositories</div>
-        </div>
-        <div class="github-stat-card glass-card">
-          <div class="stat-value" data-target="150">0</div>
-          <div class="stat-label">Commits</div>
-        </div>
-        <div class="github-stat-card glass-card">
-          <div class="stat-value" data-target="10">0</div>
-          <div class="stat-label">Technologies</div>
-        </div>
-        <div class="github-stat-card glass-card">
-          <div class="stat-value" data-target="100">0</div>
-          <div class="stat-label">% Backend</div>
-        </div>
+        <div class="github-stat-card glass-card"><div class="stat-value" data-target="3">0</div><div class="stat-label">Repositories</div></div>
+        <div class="github-stat-card glass-card"><div class="stat-value" data-target="150">0</div><div class="stat-label">Commits</div></div>
+        <div class="github-stat-card glass-card"><div class="stat-value" data-target="10">0</div><div class="stat-label">Technologies</div></div>
+        <div class="github-stat-card glass-card"><div class="stat-value" data-target="100">0</div><div class="stat-label">% Backend</div></div>
       </div>
-
       <div class="github-lang-card glass-card">
         <h3 class="lang-title">Language Distribution</h3>
         <div class="lang-bar-track">
-          <div class="lang-segment java"    style="width:75%" title="Java 75%"></div>
-          <div class="lang-segment sql"     style="width:15%" title="SQL 15%"></div>
-          <div class="lang-segment xml"     style="width:7%"  title="XML/YAML 7%"></div>
-          <div class="lang-segment other"   style="width:3%"  title="Other 3%"></div>
+          <div class="lang-segment java" style="width:75%" title="Java 75%"></div>
+          <div class="lang-segment sql"  style="width:15%" title="SQL 15%"></div>
+          <div class="lang-segment xml"  style="width:7%"  title="XML/YAML 7%"></div>
+          <div class="lang-segment other" style="width:3%" title="Other 3%"></div>
         </div>
         <div class="lang-legend">
           <span class="legend-item"><span class="legend-dot java"></span>Java 75%</span>
@@ -535,7 +339,6 @@
           <span class="legend-item"><span class="legend-dot other"></span>Other 3%</span>
         </div>
       </div>
-
       <div class="github-cta">
         <a href="https://github.com/Shivaji1432" target="_blank" class="btn-primary">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
@@ -545,80 +348,39 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════════════ CONTACT ════════════════════════════ -->
   <section class="section contact" id="contact">
     <div class="container">
       <div class="section-eyebrow">06 — Contact</div>
       <h2 class="section-title">Let's<br /><span class="accent">Connect</span></h2>
-
       <div class="contact-grid">
         <div class="contact-left">
-          <p class="contact-intro">
-            I'm currently open to backend developer roles. If you're looking for someone who can architect secure REST APIs, manage database layers, and ship production-ready Java applications — let's talk.
-          </p>
-
+          <p class="contact-intro">I'm currently open to backend developer roles. If you're looking for someone who can architect secure REST APIs, manage database layers, and ship production-ready Java applications — let's talk.</p>
           <div class="contact-items">
             <a href="mailto:shivshankar@email.com" class="contact-item glass-card">
-              <div class="contact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div>
-                <p class="contact-label">Email</p>
-                <p class="contact-value">shivshankar@email.com</p>
-              </div>
+              <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div><p class="contact-label">Email</p><p class="contact-value">shivshankar@email.com</p></div>
             </a>
-
             <a href="https://linkedin.com/in/shivshankaryadav" target="_blank" class="contact-item glass-card">
-              <div class="contact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              </div>
-              <div>
-                <p class="contact-label">LinkedIn</p>
-                <p class="contact-value">linkedin.com/in/shivshankaryadav</p>
-              </div>
+              <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+              <div><p class="contact-label">LinkedIn</p><p class="contact-value">linkedin.com/in/shivshankaryadav</p></div>
             </a>
-
             <a href="https://github.com/Shivaji1432" target="_blank" class="contact-item glass-card">
-              <div class="contact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              </div>
-              <div>
-                <p class="contact-label">GitHub</p>
-                <p class="contact-value">github.com/shivshankaryadav</p>
-              </div>
+              <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+              <div><p class="contact-label">GitHub</p><p class="contact-value">github.com/Shivaji1432</p></div>
             </a>
-
             <div class="contact-item glass-card">
-              <div class="contact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <p class="contact-label">Location</p>
-                <p class="contact-value">Ahmedabad, Gujarat, India</p>
-              </div>
+              <div class="contact-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><p class="contact-label">Location</p><p class="contact-value">Ahmedabad, Gujarat, India</p></div>
             </div>
           </div>
         </div>
-
         <div class="contact-form-wrap glass-card">
           <h3 class="form-title">Send a Message</h3>
           <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
-            <div class="form-group">
-              <label class="form-label">Name</label>
-              <input type="text" class="form-input" placeholder="Your name" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label">Email</label>
-              <input type="email" class="form-input" placeholder="your@email.com" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label">Subject</label>
-              <input type="text" class="form-input" placeholder="Job opportunity / Collaboration" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label">Message</label>
-              <textarea class="form-input form-textarea" placeholder="Tell me about the role or project..." rows="4" required></textarea>
-            </div>
+            <div class="form-group"><label class="form-label">Name</label><input type="text" class="form-input" placeholder="Your name" required /></div>
+            <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="your@email.com" required /></div>
+            <div class="form-group"><label class="form-label">Subject</label><input type="text" class="form-input" placeholder="Job opportunity / Collaboration" required /></div>
+            <div class="form-group"><label class="form-label">Message</label><textarea class="form-input form-textarea" placeholder="Tell me about the role or project..." rows="4" required></textarea></div>
             <button type="submit" class="btn-primary form-submit">
               Send Message
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
@@ -630,16 +392,11 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════════════ FOOTER ════════════════════════════ -->
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
-        <div class="footer-brand">
-          <span class="brand-bracket">&lt;</span>ShivShankar<span class="brand-slash">/</span><span class="brand-bracket">&gt;</span>
-        </div>
-        <p class="footer-text">
-          Built with Java passion · Deployed from Ahmedabad 🇮🇳
-        </p>
+        <div class="footer-brand"><span class="brand-bracket">&lt;</span>ShivShankar<span class="brand-slash">/</span><span class="brand-bracket">&gt;</span></div>
+        <p class="footer-text">Built with Java passion · Deployed from Ahmedabad 🇮🇳</p>
         <button class="resume-download-btn" onclick="downloadResume()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Download Resume
